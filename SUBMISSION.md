@@ -1,8 +1,8 @@
 **Submission Header:** Problem 4 – AI Voice Agent Safety & Invariant Verification
-**Candidate Name:** Kurva Gayathri
+**Candidate Name:** Kuruva Gayathri
 **Institution & Roll Identifier:** VIT-AP | 23BCE20212
-**GitHub Repository Link:** [Public GitHub Repository URL]
-**Target Commit Hash:** [Exact 7-to-40 character Git SHA]
+**GitHub Repository Link:** https://github.com/gayathri-kuruva2005/yubi-problem-4-voice-safety
+**Target Commit Hash:** f1532d6117e55014a39ca243f9cbb8ed876300e8
 
 ## 1. Problem Definition
 Autonomous voice agents executing 100,000+ daily lending and wealth calls risk catastrophic regulatory and security breaches: leaking obfuscated PII/PCI card digits, disclosing balances pre-KYC, ignoring do-not-call opt-outs, hallucinating EMIs/APRs, or succumbing to jailbreaks. Auditing must be deterministic, zero-false-negative on critical S0 violations, and sub-millisecond.
