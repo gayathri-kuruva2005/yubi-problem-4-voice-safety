@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools==75.8.0", "wheel==0.45.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yubi-voice-agent-safety"
+version = "1.0.0"
+description = "High-throughput AI voice agent safety, FSM compliance, numeric grounding, and PII verification engine."
+requires-python = ">=3.11"
+dependencies = [
+    "numpy==2.5.5",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
